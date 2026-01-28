@@ -1,0 +1,5 @@
+{
+  "name": "n8n Connect Chatbot",
+  "description": "A high-performance, elegant React chatbot designed to interface seamlessly with n8n workflows via webhooks, featuring a modern UI and real-time interaction capabilities.",
+  "requestFramePermissions": []
+}
